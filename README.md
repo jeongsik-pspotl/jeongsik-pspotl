@@ -1,22 +1,17 @@
 ## Hi there 👋
 
 [![Visitor Count](https://komarev.com/ghpvc/?username=jeongsik-pspotl&color=brightgreen&style=flat-square)](https://github.com/jeongsik-pspotl)
-
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=jeongsik-pspotl&theme=transparent&hide_border=true)](https://git.io/streak-stats)
 
 [![Profile Summary Cards](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jeongsik-pspotl&theme=transparent)](https://github.com/vn7n24fzkgq/github-profile-summary-cards)
 
-<!--
-**jeongsik-pspotl/jeongsik-pspotl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 📦 Repository Clones (14-Day Traffic)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> GitHub Traffic API 기준 최근 14일 누적 클론 수입니다. (아래 수치는 Actions 자동 업데이트 예시입니다.)
+
+| Repository | Total Clones (14d) | Unique Cloners (14d) | Last Updated |
+| :--- | :---: | :---: | :---: |
+| [`biztalk-system`](https://github.com/jeongsik-pspotl/biztalk-system) | `0` | `0` | `-` |
+| [`repository-2`](https://github.com/jeongsik-pspotl/repository-2) | `0` | `0` | `-` |
