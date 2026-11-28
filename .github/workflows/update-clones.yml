@@ -19,7 +19,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
           OWNER: jeongsik-pspotl
-          REPOS: "biztalk-system,repository-2"
+          REPOS: "pspotl_msa_ums,geminipspotlaction"
         run: |
           python3 - << 'EOF'
           import datetime
