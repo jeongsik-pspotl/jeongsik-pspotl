@@ -13,5 +13,5 @@
 
 | Repository | Total Clones (14d) | Unique Cloners (14d) | Last Updated |
 | :--- | :---: | :---: | :---: |
-| [`biztalk-system`](https://github.com/jeongsik-pspotl/biztalk-system) | `0` | `0` | `-` |
-| [`repository-2`](https://github.com/jeongsik-pspotl/repository-2) | `0` | `0` | `-` |
+| [`biztalk-system`](https://github.com/jeongsik-pspotl/geminipspotlaction) | `0` | `0` | `-` |
+| [`repository-2`](https://github.com/jeongsik-pspotl/pspotl_msa_ums) | `0` | `0` | `-` |
