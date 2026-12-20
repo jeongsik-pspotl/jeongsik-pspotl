@@ -13,5 +13,5 @@
 
 | Repository | Total Clones (14d) | Unique Cloners (14d) | Last Updated |
 | :--- | :---: | :---: | :---: |
-| [`pspotl_msa_ums`](https://github.com/jeongsik-pspotl/pspotl_msa_ums) | `31` | `19` | 2026-12-19 20:48 UTC |
-| [`geminipspotlaction`](https://github.com/jeongsik-pspotl/geminipspotlaction) | `4` | `4` | 2026-12-19 20:48 UTC |
+| [`pspotl_msa_ums`](https://github.com/jeongsik-pspotl/pspotl_msa_ums) | `31` | `19` | 2026-12-20 03:20 UTC |
+| [`geminipspotlaction`](https://github.com/jeongsik-pspotl/geminipspotlaction) | `4` | `4` | 2026-12-20 03:20 UTC |
